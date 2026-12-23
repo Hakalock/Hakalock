@@ -6,7 +6,7 @@
 
 *Designing scalable backend systems, clean APIs, and maintainable software architectures.*
 
-📍 Girardot, Colombia · 🌍 Open to Remote Opportunities
+ Girardot, Colombia ·  Open to Remote Opportunities
 
 [![Email](https://img.shields.io/badge/justynhadartangarifebrinez@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:justynhadartangarifebrinez@gmail.com)
 
